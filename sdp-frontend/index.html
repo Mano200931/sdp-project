@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SdP Project | Societal Problem Matchmaking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="loginView" class="login-shell">
+    <section class="login-art">
+      <div class="brand light"><span class="brand-mark">S</span><span>SdP <b>Project</b></span></div>
+      <div class="art-copy">
+        <span class="eyebrow">A BETTER WAY TO MAKE AN IMPACT</span>
+        <h1>Big change<br>starts with <em>one report.</em></h1>
+        <p>Connect real-world problems with the people, skills and organisations ready to solve them.</p>
+        <div class="art-stats"><div><strong>01</strong><span>Report a problem</span></div><div><strong>02</strong><span>Find the right help</span></div><div><strong>03</strong><span>Track the impact</span></div></div>
+      </div>
+      <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+      <div class="art-footer">CONNECTING COMMUNITIES · CREATING CHANGE</div>
+    </section>
+    <section class="login-panel">
+      <div class="mobile-brand brand"><span class="brand-mark">S</span><span>SdP <b>Project</b></span></div>
+      <div class="login-card">
+        <span class="eyebrow dark-eyebrow">WELCOME TO SDP</span>
+        <h2>Make an impact<br>that matters.</h2>
+        <p class="muted">Sign in to continue to your community dashboard.</p>
+        <form id="loginForm">
+          <label for="nameInput">Your name</label>
+          <input id="nameInput" type="text" placeholder="e.g. Mano Bharathi" required />
+          <label for="roleInput">I’m here as a</label>
+          <select id="roleInput"><option value="citizen">Citizen / Community member</option><option value="solver">Solution provider</option><option value="authority">Authority / Organisation</option></select>
+          <button class="primary-btn full" type="submit">Enter dashboard <span>→</span></button>
+        </form>
+        <div class="demo-note"><span class="pulse"></span> Demo mode · No password required</div>
+      </div>
+      <p class="login-bottom">By continuing, you agree to help build safer, stronger communities.</p>
+    </section>
+  </main>
+
+  <main id="appView" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="brand"><span class="brand-mark">S</span><span>SdP <b>Project</b></span></div>
+      <div class="workspace-label">WORKSPACE</div>
+      <nav>
+        <button class="nav-link active" data-page="overview"><span>▦</span> Overview</button>
+        <button class="nav-link" data-page="problems"><span>◈</span> Explore problems</button>
+        <button class="nav-link" data-page="myreports"><span>▤</span> My reports</button>
+        <button class="nav-link" data-page="matches"><span>◎</span> Matches <small class="nav-count">3</small></button>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><div class="help-icon">✳</div><strong>Every action counts.</strong><p>Small contributions can create lasting change.</p></div><button id="logoutBtn" class="logout-btn">↪ &nbsp; Sign out</button></div>
+    </aside>
+    <section class="main-area">
+      <header class="topbar"><div class="breadcrumb">Workspace <span>/</span> <b id="crumbText">Overview</b></div><div class="top-actions"><span class="live-pill"><i></i> Demo workspace</span><div class="avatar" id="avatar">M</div><div class="user-meta"><b id="userName">Mano</b><span id="userRole">Citizen</span></div></div></header>
+      <div class="content" id="pageContent"></div>
+    </section>
+  </main>
+  <div id="toast" class="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
